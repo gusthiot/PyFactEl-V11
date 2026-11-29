@@ -20,7 +20,7 @@ class Sap(CsvImport):
 
         for donnee in self.donnees:
             if donnee['track-status'] == 'ERROR':
-                donnees_list.append(donnee['invoice-id'])
+                donnees_list.append(donnee['track-invoice-id'])
 
         self.donnees = donnees_list
 
